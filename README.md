@@ -86,4 +86,4 @@ heaters and is asyncio-based.
 
 ## License
 
-[MIT](LICENSE)
+[MIT](https://github.com/routeralle-se/millnorway/blob/main/LICENSE)
