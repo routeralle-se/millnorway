@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+dist/
+.env
+.*_cache/
+uv.lock
+.DS_Store
