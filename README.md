@@ -12,10 +12,8 @@ may stop working if Mill changes that API.
 
 ## Install
 
-From a checkout of this repository:
-
 ```
-pip install .
+pip install millnorway
 ```
 
 ## Python
